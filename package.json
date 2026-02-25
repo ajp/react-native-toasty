@@ -1,7 +1,7 @@
 {
   "name": "react-native-dan-forden",
   "description": "Super simple react native toast that's just gonna work. (web, native, expo)",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "main": "src/index.ts",
   "files": [
     "src"
@@ -31,6 +31,8 @@
   },
   "devDependencies": {
     "@types/react": "^18.2.75",
+    "@types/react-dom": "^18.2.25",
+    "react-dom": "18.2.0",
     "react": "^18.2.0",
     "react-native": "^0.73.6",
     "react-native-gesture-handler": "^2.16.0",
